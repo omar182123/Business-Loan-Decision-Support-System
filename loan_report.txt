@@ -1,0 +1,127 @@
+==================================================
+LOAN CALCULATION REPORT
+==================================================
+Loan Amount:        $15,000.00
+Annual Rate:         7.50%
+Loan Term:           3 years
+Monthly Income:     $8,500.00
+Monthly Expenses:   $6,200.00
+--------------------------------------------------
+Monthly Repayment:  $466.59
+Total Repayment:    $16,797.36
+Total Interest:     $1,797.36
+Monthly Surplus:    $1,833.41
+Affordability:       Affordable
+==================================================
+
+==================================================
+LOAN CALCULATION REPORT
+==================================================
+Loan Amount:        $5,000.00
+Annual Rate:         5.00%
+Loan Term:           5 years
+Monthly Income:     $500.00
+Monthly Expenses:   $200.00
+--------------------------------------------------
+Monthly Repayment:  $94.36
+Total Repayment:    $5,661.37
+Total Interest:     $661.37
+Monthly Surplus:    $205.64
+Affordability:       Affordable
+==================================================
+
+==================================================
+LOAN CALCULATION REPORT
+==================================================
+Loan Amount:        $120,000.00
+Annual Rate:         15.00%
+Loan Term:           6 years
+Monthly Income:     $45,000.00
+Monthly Expenses:   $40,000.00
+--------------------------------------------------
+Monthly Repayment:  $2,537.40
+Total Repayment:    $182,692.92
+Total Interest:     $62,692.92
+Monthly Surplus:    $2,462.60
+Affordability:       Affordable
+==================================================
+
+==================================================
+LOAN CALCULATION REPORT
+==================================================
+Loan Amount:        $74,000.00
+Annual Rate:         9.40%
+Loan Term:           5 years
+Monthly Income:     $3,400.00
+Monthly Expenses:   $3,000.00
+--------------------------------------------------
+Monthly Repayment:  $1,550.52
+Total Repayment:    $93,031.43
+Total Interest:     $19,031.43
+Monthly Surplus:    $-1,150.52
+Affordability:       Not Affordable
+==================================================
+
+==================================================
+LOAN CALCULATION REPORT
+==================================================
+Loan Amount:        $510,000,000,066.00
+Annual Rate:         12.00%
+Loan Term:           101 years
+Monthly Income:     $71,000,544,300.00
+Monthly Expenses:   $7,000,000,000.00
+--------------------------------------------------
+Monthly Repayment:  $5,100,029,517.35
+Total Repayment:    $6,181,235,775,029.10
+Total Interest:     $5,671,235,774,963.10
+Monthly Surplus:    $58,900,514,782.65
+Affordability:       Affordable
+==================================================
+
+==================================================
+LOAN CALCULATION REPORT
+==================================================
+Loan Amount:        $45,000.00
+Annual Rate:         5.00%
+Loan Term:           2 years
+Monthly Income:     $38,000.00
+Monthly Expenses:   $32,000.00
+--------------------------------------------------
+Monthly Repayment:  $1,974.21
+Total Repayment:    $47,381.10
+Total Interest:     $2,381.10
+Monthly Surplus:    $4,025.79
+Affordability:       Affordable
+==================================================
+
+==================================================
+LOAN CALCULATION REPORT
+==================================================
+Loan Amount:        $52,000.00
+Annual Rate:         9.00%
+Loan Term:           3 years
+Monthly Income:     $43,000.00
+Monthly Expenses:   $42,000.00
+--------------------------------------------------
+Monthly Repayment:  $1,653.59
+Total Repayment:    $59,529.10
+Total Interest:     $7,529.10
+Monthly Surplus:    $-653.59
+Affordability:       Not Affordable
+==================================================
+
+LOAN CALCULATION REPORT
+==================================================
+Loan Amount:        $45,000.00
+Annual Rate:         6.00%
+Loan Term:           3 years
+Monthly Income:     $15,000.00
+Monthly Expenses:   $12,500.00
+--------------------------------------------------
+Monthly Repayment:  $1,368.99
+Total Repayment:    $49,283.54
+Total Interest:     $4,283.54
+Monthly Surplus:    $1,131.01
+Affordability:       Affordable
+
+

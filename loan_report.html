@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Loan Report</title>
+    <style>
+        body  { font-family: Arial, sans-serif; margin: 40px; }
+        h1    { color: #2c3e50; }
+        table { border-collapse: collapse; width: 60%; margin-top: 20px; }
+        th    { background-color: #3174a3; color: white;
+                 padding: 10px; text-align: left; }
+        td    { padding: 8px; border: 1px solid #ccc; }
+        tr:nth-child(ODD) { background-color: #d0e0eb; }
+        .status { font-weight: bold; color: #28a745; font-size: 1.2em; }
+    </style>
+</head>
+<body>
+    <h1>Business Loan Repayment Report</h1>
+    <h2>Input Values</h2>
+    <table>
+        <tr><th>Input</th><th>Value</th></tr>
+        <tr><td>Loan Amount</td><td>$15,000.00</td></tr>
+        <tr><td>Annual Interest Rate</td><td>7.50%</td></tr>
+        <tr><td>Loan Term</td><td>3 years</td></tr>
+        <tr><td>Monthly Income</td><td>$8,500.00</td></tr>
+        <tr><td>Monthly Expenses</td><td>$6,200.00</td></tr>
+    </table>
+    <h2>Calculated Results</h2>
+    <table>
+        <tr><th>Output</th><th>Value</th></tr>
+        <tr><td>Monthly Repayment</td><td>$466.59</td></tr>
+        <tr><td>Total Repayment</td><td>$16,797.36</td></tr>
+        <tr><td>Total Interest Paid</td><td>$1,797.36</td></tr>
+        <tr><td>Monthly Cash Surplus</td><td>$1,833.41</td></tr>
+    </table>
+    <h2>Affordability Status</h2>
+    <p class="status">Affordable</p>
+</body>
+</html>
